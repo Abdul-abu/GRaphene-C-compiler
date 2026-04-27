@@ -5,6 +5,6 @@
 #include <iostream>
 
 int main() {
-    std::cout << "Graphene C++ works! No Makefile needed.\n";
+    std::cout << "yayyyyy Graphene C++ works! No Makefile needed.\n";
     return 0;
 }
